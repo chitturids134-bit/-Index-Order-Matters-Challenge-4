@@ -135,4 +135,8 @@ WHERE department = 'Sales'
 
 ---
 
+## Kalvium Challenge 4 submission
+
+This branch documents the composite index investigation (`Changes.md`), reproducible `EXPLAIN ANALYZE` steps above, and the corrected index order for the multi-filter employee query.
+
 Happy debugging and index optimizing!
